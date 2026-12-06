@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>KillClipper</AssemblyName>
+    <RootNamespace>KillClipper</RootNamespace>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>Assets\killclipper.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);CA1416;WFO1000;WFO5001</NoWarn>
+    <Product>KillClipper</Product>
+    <Description>KillClipper - Fortnite-Kills automatisch clippen</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="Guna.UI2.WinForms" Version="2.0.4.7" />
+    <!-- WPF-Oberflaeche; WinForms nur fuer Screen/Keys/Bitmap, daher dessen globale usings aus -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+</Project>
+
